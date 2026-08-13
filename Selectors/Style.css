@@ -1,0 +1,58 @@
+/* Universal selector */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* Element selector */
+h1 {
+    color: blue;
+}
+
+/* ID selector */
+#myParagraph {
+    color: red;
+    font-size: 20px;
+}
+
+/* Class selector */
+.myClass {
+    color: green;
+    font-weight: bold;
+}
+
+/* Attribute selector */
+p[title] {
+    color: purple;
+}
+
+/* Descendant selector */
+div p {
+    background-color: lightblue;
+}
+
+/* Child selector */
+div > p {
+    border: 2px solid blue;
+}
+
+/* Adjacent sibling selector */
+p + p {
+    margin-top: 20px;
+}
+
+/* General sibling selector */
+p ~ p {
+    text-decoration: underline;
+}
+
+/* Pseudo-class selector */
+p:hover {
+    color: orange;
+    cursor: pointer;
+}
+
+/* Pseudo-element selector */
+p::first-letter {
+    font-size: 30px;
+    font-weight: bold;
+}
