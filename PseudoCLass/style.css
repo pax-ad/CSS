@@ -1,0 +1,40 @@
+/* Pseudo-class: hover */
+a:hover {
+    color: red !important;
+    text-decoration: underline !important;
+}
+
+/* Pseudo-class: active */
+a:active {
+    color: green !important;
+}
+
+/* Pseudo-class: focus */
+input:focus {
+    border: 2px solid blue;
+    outline: none;
+    background-color: lightblue;
+}
+
+/* Pseudo-class: first-child */
+ul li:first-child {
+    color: red;
+    font-weight: bold;
+}
+
+/* Pseudo-class: last-child */
+ul li:last-child {
+    color: green;
+    font-weight: bold;
+}
+
+/* Pseudo-class: nth-child */
+ul li:nth-child(2) {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Pseudo-class: not */
+ul li:not(:first-child) {
+    background-color: lightgray;
+}
